@@ -1,0 +1,6 @@
+{
+  "name": "Maternal Care Platform Features",
+  "description": "Comprehensive feature overview covering physical tracking, mental health support, workplace tools, community, expert education, and accessible UX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
